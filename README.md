@@ -7,7 +7,7 @@
 | Detail | Information |
 |---|---|
 | Student Name | Prateek Baliyan |
-| University Roll Number | [Enter your roll number] |
+| University Roll Number | 240029152016 |
 | Repository | [SSED-ESE-Set-A](https://github.com/Prateekbaliyan/SSED-ESE-Set-A) |
 | Container Registry | Docker Hub |
 | Kubernetes Platform | Minikube |
